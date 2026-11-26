@@ -1,0 +1,350 @@
+
+> planforge-ai@2.6.7 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: live advisor HTTP integration with mocked Google: ordinary text, structured audience, 503 and local cap
+ok 1 - live advisor HTTP integration with mocked Google: ordinary text, structured audience, 503 and local cap
+  ---
+  duration_ms: 203.593562
+  type: 'test'
+  ...
+# Subtest: advisor accepts normal JSON, fenced JSON and plain text but rejects malformed audience data
+ok 2 - advisor accepts normal JSON, fenced JSON and plain text but rejects malformed audience data
+  ---
+  duration_ms: 5.132184
+  type: 'test'
+  ...
+# Subtest: advisor request sends compact project context and distinguishes live, demo and HTTP failures
+ok 3 - advisor request sends compact project context and distinguishes live, demo and HTTP failures
+  ---
+  duration_ms: 0.789086
+  type: 'test'
+  ...
+# Subtest: assistance buttons retain intended action even when a custom question is present
+ok 4 - assistance buttons retain intended action even when a custom question is present
+  ---
+  duration_ms: 0.249749
+  type: 'test'
+  ...
+# Subtest: first transient Gemini failure retries once, reuses identical payload and returns successful advice
+ok 5 - first transient Gemini failure retries once, reuses identical payload and returns successful advice
+  ---
+  duration_ms: 1.646193
+  type: 'test'
+  ...
+# Subtest: retry is bounded; quota, credentials and safety errors never auto retry
+ok 6 - retry is bounded; quota, credentials and safety errors never auto retry
+  ---
+  duration_ms: 2.249033
+  type: 'test'
+  ...
+# Subtest: sixth step migration preserves answers and ready dossier; stale or missing sections cannot export
+ok 7 - sixth step migration preserves answers and ready dossier; stale or missing sections cannot export
+  ---
+  duration_ms: 1.949141
+  type: 'test'
+  ...
+# Subtest: compact advisor shows latest response and folds previous advice and technical details
+ok 8 - compact advisor shows latest response and folds previous advice and technical details
+  ---
+  duration_ms: 0.652054
+  type: 'test'
+  ...
+# Subtest: local HTTP smoke: demo profile, dossier, individual section, audience, what-if, validation, static modules
+ok 9 - local HTTP smoke: demo profile, dossier, individual section, audience, what-if, validation, static modules
+  ---
+  duration_ms: 278.959896
+  type: 'test'
+  ...
+# Subtest: missing marketing channels and other qualitative fields no longer reject the profile
+ok 10 - missing marketing channels and other qualitative fields no longer reject the profile
+  ---
+  duration_ms: 4.589201
+  type: 'test'
+  ...
+# Subtest: missing or malformed optional audience preserves profile, flags review, keeps financial validation strict
+ok 11 - missing or malformed optional audience preserves profile, flags review, keeps financial validation strict
+  ---
+  duration_ms: 6.492193
+  type: 'test'
+  ...
+# Subtest: advisor accepts missing fields with French review note and recognises marketingChannels alias
+ok 12 - advisor accepts missing fields with French review note and recognises marketingChannels alias
+  ---
+  duration_ms: 0.962442
+  type: 'test'
+  ...
+# Subtest: mocked live HTTP: incomplete first profile succeeds and proceeds to dossier without extra requests
+ok 13 - mocked live HTTP: incomplete first profile succeeds and proceeds to dossier without extra requests
+  ---
+  duration_ms: 289.056209
+  type: 'test'
+  ...
+# Subtest: default financial model
+ok 14 - default financial model
+  ---
+  duration_ms: 3.877991
+  type: 'test'
+  ...
+# Subtest: scenarios and edge cases
+ok 15 - scenarios and edge cases
+  ---
+  duration_ms: 2.756353
+  type: 'test'
+  ...
+# Subtest: agents preserve context and mark demo
+ok 16 - agents preserve context and mark demo
+  ---
+  duration_ms: 8.001534
+  type: 'test'
+  ...
+# Subtest: office package signature
+ok 17 - office package signature
+  ---
+  duration_ms: 23.717847
+  type: 'test'
+  ...
+# Subtest: keyword-only profile; budget and currency constraints
+ok 18 - keyword-only profile; budget and currency constraints
+  ---
+  duration_ms: 2.052383
+  type: 'test'
+  ...
+# Subtest: manual finance lock and rejection of bad outputs
+ok 19 - manual finance lock and rejection of bad outputs
+  ---
+  duration_ms: 1.218821
+  type: 'test'
+  ...
+# Subtest: complete dossier uses deterministic scenarios and a funding gap
+ok 20 - complete dossier uses deterministic scenarios and a funding gap
+  ---
+  duration_ms: 2.389772
+  type: 'test'
+  ...
+# Subtest: exports preserve generated assumptions and stale warnings
+ok 21 - exports preserve generated assumptions and stale warnings
+  ---
+  duration_ms: 12.898961
+  type: 'test'
+  ...
+# Subtest: application modal requires explicit approval, Escape cancels, destructive actions use specific labels, and focus is restored
+ok 22 - application modal requires explicit approval, Escape cancels, destructive actions use specific labels, and focus is restored
+  ---
+  duration_ms: 1.245661
+  type: 'test'
+  ...
+# Subtest: no browser confirmation, alert or prompt calls remain in frontend scripts
+ok 23 - no browser confirmation, alert or prompt calls remain in frontend scripts
+  ---
+  duration_ms: 25.711283
+  type: 'test'
+  ...
+# Subtest: diagnostics classify nested network errors without disclosing secrets
+ok 24 - diagnostics classify nested network errors without disclosing secrets
+  ---
+  duration_ms: 0.760494
+  type: 'test'
+  ...
+# Subtest: HTTP failures distinguish quota, model and permissions
+ok 25 - HTTP failures distinguish quota, model and permissions
+  ---
+  duration_ms: 0.193385
+  type: 'test'
+  ...
+# Subtest: Step 5 recovers from bulk HTTP 503 using the working individual endpoint; no partial overwrite
+ok 26 - Step 5 recovers from bulk HTTP 503 using the working individual endpoint; no partial overwrite
+  ---
+  duration_ms: 2.825935
+  type: 'test'
+  ...
+# Subtest: interrupted recovery resumes only missing sections after JSON persistence
+ok 27 - interrupted recovery resumes only missing sections after JSON persistence
+  ---
+  duration_ms: 1.034078
+  type: 'test'
+  ...
+# Subtest: quota, permission and permanent DNS failures do not cause extra requests; declined recovery leaves drafts intact
+ok 28 - quota, permission and permanent DNS failures do not cause extra requests; declined recovery leaves drafts intact
+  ---
+  duration_ms: 0.448513
+  type: 'test'
+  ...
+# Subtest: changing assumptions invalidates old recovery; demo success stays on bulk path
+ok 29 - changing assumptions invalidates old recovery; demo success stays on bulk path
+  ---
+  duration_ms: 0.410397
+  type: 'test'
+  ...
+# Subtest: HTTP errors preserve status and route; recovery state not sent to Gemini endpoint
+ok 30 - HTTP errors preserve status and route; recovery state not sent to Gemini endpoint
+  ---
+  duration_ms: 0.322907
+  type: 'test'
+  ...
+# Subtest: missing core fields receive tailored suggestions; zero is a valid user-provided figure
+ok 31 - missing core fields receive tailored suggestions; zero is a valid user-provided figure
+  ---
+  duration_ms: 1.832728
+  type: 'test'
+  ...
+# Subtest: financial estimates remain protected; unknown capital is never presented as confirmed
+ok 32 - financial estimates remain protected; unknown capital is never presented as confirmed
+  ---
+  duration_ms: 0.632495
+  type: 'test'
+  ...
+# Subtest: French, demo and quick-start confirmation use accurate wording
+ok 33 - French, demo and quick-start confirmation use accurate wording
+  ---
+  duration_ms: 0.999497
+  type: 'test'
+  ...
+# Subtest: unsupported dialog environments fail closed without calling browser confirmation
+ok 34 - unsupported dialog environments fail closed without calling browser confirmation
+  ---
+  duration_ms: 0.6831
+  type: 'test'
+  ...
+# Subtest: fully supplied fields do not trigger missing-information confirmation
+ok 35 - fully supplied fields do not trigger missing-information confirmation
+  ---
+  duration_ms: 0.205133
+  type: 'test'
+  ...
+# Subtest: native confirmation dialog exposes explicit choices and handles cancellation
+ok 36 - native confirmation dialog exposes explicit choices and handles cancellation
+  ---
+  duration_ms: 1.702556
+  type: 'test'
+  ...
+# Subtest: financial preview edits preserve advanced categories and original active finance
+ok 37 - financial preview edits preserve advanced categories and original active finance
+  ---
+  duration_ms: 8.272904
+  type: 'test'
+  ...
+# Subtest: partial location edits retain old country and clearing explicit answers releases confirmed values
+ok 38 - partial location edits retain old country and clearing explicit answers releases confirmed values
+  ---
+  duration_ms: 0.441672
+  type: 'test'
+  ...
+# Subtest: dashboard uses actual deterministic projections, status labels and accessible charts
+ok 39 - dashboard uses actual deterministic projections, status labels and accessible charts
+  ---
+  duration_ms: 1.90163
+  type: 'test'
+  ...
+# Subtest: financial workspace exposes exactly one active view, preserves all controls and supports both languages
+ok 40 - financial workspace exposes exactly one active view, preserves all controls and supports both languages
+  ---
+  duration_ms: 26.885197
+  type: 'test'
+  ...
+# Subtest: public interface has no decorative right-arrow characters
+ok 41 - public interface has no decorative right-arrow characters
+  ---
+  duration_ms: 1.558153
+  type: 'test'
+  ...
+# Subtest: additive V2 migration preserves old project, finance, unknown fields and drafts
+ok 42 - additive V2 migration preserves old project, finance, unknown fields and drafts
+  ---
+  duration_ms: 2.139732
+  type: 'test'
+  ...
+# Subtest: wizard back, continue, optional skips, JSON recovery and confirmation
+ok 43 - wizard back, continue, optional skips, JSON recovery and confirmation
+  ---
+  duration_ms: 1.554176
+  type: 'test'
+  ...
+# Subtest: all six wizard screens render in English and French; contextual actions and quick start
+ok 44 - all six wizard screens render in English and French; contextual actions and quick start
+  ---
+  duration_ms: 4.896976
+  type: 'test'
+  ...
+# Subtest: restaurant audience segments and contextual validation; no invented statistics
+ok 45 - restaurant audience segments and contextual validation; no invented statistics
+  ---
+  duration_ms: 6.527436
+  type: 'test'
+  ...
+# Subtest: Kano restaurant: meals + catering, startup, costs, margin, payback, monthly/annual totals
+ok 46 - Kano restaurant: meals + catering, startup, costs, margin, payback, monthly/annual totals
+  ---
+  duration_ms: 2.167272
+  type: 'test'
+  ...
+# Subtest: France ecommerce: seasonality and independently configurable scenarios
+ok 47 - France ecommerce: seasonality and independently configurable scenarios
+  ---
+  duration_ms: 3.086511
+  type: 'test'
+  ...
+# Subtest: software consultancy: retention applies only to recurring streams
+ok 48 - software consultancy: retention applies only to recurring streams
+  ---
+  duration_ms: 1.049491
+  type: 'test'
+  ...
+# Subtest: Nigeria agriculture: ramp-up, no sales, negative cash and zero contribution
+ok 49 - Nigeria agriculture: ramp-up, no sales, negative cash and zero contribution
+  ---
+  duration_ms: 1.898045
+  type: 'test'
+  ...
+# Subtest: Photography: editing streams and deterministic what-if does not mutate assumptions
+ok 50 - Photography: editing streams and deterministic what-if does not mutate assumptions
+  ---
+  duration_ms: 2.669505
+  type: 'test'
+  ...
+# Subtest: simulator, charts and advisor rendering in both languages
+ok 51 - simulator, charts and advisor rendering in both languages
+  ---
+  duration_ms: 34.489755
+  type: 'test'
+  ...
+# Subtest: AI advanced profile validation, currency protection and locked advanced assumptions
+ok 52 - AI advanced profile validation, currency protection and locked advanced assumptions
+  ---
+  duration_ms: 5.036854
+  type: 'test'
+  ...
+# Subtest: advanced Office exports contain correct monthly results and snapshot label; legacy formulas retained
+ok 53 - advanced Office exports contain correct monthly results and snapshot label; legacy formulas retained
+  ---
+  duration_ms: 68.141321
+  type: 'test'
+  ...
+# Subtest: V2.5 wizard step mapping preserves every existing answer and remains idempotent
+ok 54 - V2.5 wizard step mapping preserves every existing answer and remains idempotent
+  ---
+  duration_ms: 0.746894
+  type: 'test'
+  ...
+# Subtest: workspace module: demo mode, navigation, dialogs and PDF export
+ok 55 - workspace module: demo mode, navigation, dialogs and PDF export
+  ---
+  duration_ms: 229.993489
+  type: 'test'
+  ...
+# Subtest: workspace module: live mode, navigation, dialogs and PDF export
+ok 56 - workspace module: live mode, navigation, dialogs and PDF export
+  ---
+  duration_ms: 1372.395517
+  type: 'test'
+  ...
+1..56
+# tests 56
+# suites 0
+# pass 56
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7076.266525

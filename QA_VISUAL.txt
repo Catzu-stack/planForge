@@ -1,0 +1,25 @@
+Static DOM snapshots from app renderers using illustrative Kano restaurant data. Chromium set_content; not real server navigation.
+dashboard 1440px: 1440px document width — PASS
+dashboard 834px: 834px document width — PASS
+dashboard 390px: 390px document width — PASS
+dashboard 320px: 320px document width — PASS
+wizard-1 1440px: 1440px document width — PASS
+wizard-1 834px: 834px document width — PASS
+wizard-1 390px: 390px document width — PASS
+wizard-1 320px: 320px document width — PASS
+wizard-2 1440px: 1440px document width — PASS
+wizard-2 834px: 834px document width — PASS
+wizard-2 390px: 390px document width — PASS
+wizard-2 320px: 320px document width — PASS
+wizard-3 1440px: 1440px document width — PASS
+wizard-3 834px: 834px document width — PASS
+wizard-3 390px: 390px document width — PASS
+wizard-3 320px: 320px document width — PASS
+wizard-4 1440px: 1440px document width — PASS
+wizard-4 834px: 834px document width — PASS
+wizard-4 390px: 390px document width — PASS
+wizard-4 320px: 320px document width — PASS
+wizard-5 1440px: 1440px document width — PASS
+wizard-5 834px: 834px document width — PASS
+wizard-5 390px: 390px document width — PASS
+wizard-5 320px: 320px document width — PASS

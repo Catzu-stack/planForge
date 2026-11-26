@@ -1,0 +1,9 @@
+V2.6.4 static snapshots (actual wizard rendering, not live browser interaction).
+Step 1 at 1440px: document width 1440; advisor below content: True; PASS
+Step 1 at 834px: document width 834; advisor below content: True; PASS
+Step 1 at 390px: document width 390; advisor below content: True; PASS
+Step 1 at 320px: document width 320; advisor below content: True; PASS
+Step 6 at 1440px: document width 1440; advisor below content: True; PASS
+Step 6 at 834px: document width 834; advisor below content: True; PASS
+Step 6 at 390px: document width 390; advisor below content: True; PASS
+Step 6 at 320px: document width 320; advisor below content: True; PASS

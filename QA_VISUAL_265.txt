@@ -1,0 +1,17 @@
+Static browser rendering of actual financial modules with illustrative data.
+forecast     1440: {'width': 1440, 'scroll': 1440, 'visible': ['finance-forecast']}
+forecast      834: {'width': 834, 'scroll': 834, 'visible': ['finance-forecast']}
+forecast      390: {'width': 390, 'scroll': 390, 'visible': ['finance-forecast']}
+forecast      320: {'width': 320, 'scroll': 320, 'visible': ['finance-forecast']}
+assumptions  1440: {'width': 1440, 'scroll': 1440, 'visible': ['finance-assumptions']}
+assumptions   834: {'width': 834, 'scroll': 834, 'visible': ['finance-assumptions']}
+assumptions   390: {'width': 390, 'scroll': 390, 'visible': ['finance-assumptions']}
+assumptions   320: {'width': 320, 'scroll': 320, 'visible': ['finance-assumptions']}
+scenarios    1440: {'width': 1440, 'scroll': 1440, 'visible': ['finance-scenarios']}
+scenarios     834: {'width': 834, 'scroll': 834, 'visible': ['finance-scenarios']}
+scenarios     390: {'width': 390, 'scroll': 390, 'visible': ['finance-scenarios']}
+scenarios     320: {'width': 320, 'scroll': 320, 'visible': ['finance-scenarios']}
+advisor      1440: {'width': 1440, 'scroll': 1440, 'visible': ['finance-advisor']}
+advisor       834: {'width': 834, 'scroll': 834, 'visible': ['finance-advisor']}
+advisor       390: {'width': 390, 'scroll': 390, 'visible': ['finance-advisor']}
+advisor       320: {'width': 320, 'scroll': 320, 'visible': ['finance-advisor']}
