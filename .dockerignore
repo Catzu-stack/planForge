@@ -1,0 +1,15 @@
+.env
+.env.*
+.git
+.github
+.gitignore
+node_modules/
+tests/
+coverage/
+*.log
+*.zip
+*.md
+.vscode/
+local-backups/
+local-exports/
+start-windows.bat
